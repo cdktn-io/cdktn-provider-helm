@@ -4,7 +4,9 @@
 
 ### DataHelmTemplate <a name="DataHelmTemplate" id="@cdktn/provider-helm.dataHelmTemplate.DataHelmTemplate"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template helm_template}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template | helm_template}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-helm.dataHelmTemplate.DataHelmTemplate.Initializer"></a>
 
@@ -117,7 +119,7 @@ DataHelmTemplate.Builder.create(Construct scope, java.lang.String id)
 | <code><a href="#@cdktn/provider-helm.dataHelmTemplate.DataHelmTemplate.Initializer.parameter.skipCrds">skipCrds</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | If set, no CRDs will be installed. By default, CRDs are installed if not already present. |
 | <code><a href="#@cdktn/provider-helm.dataHelmTemplate.DataHelmTemplate.Initializer.parameter.skipTests">skipTests</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | If set, tests will not be rendered. By default, tests are rendered. |
 | <code><a href="#@cdktn/provider-helm.dataHelmTemplate.DataHelmTemplate.Initializer.parameter.timeout">timeout</a></code> | <code>java.lang.Number</code> | Time in seconds to wait for any individual Kubernetes operation. |
-| <code><a href="#@cdktn/provider-helm.dataHelmTemplate.DataHelmTemplate.Initializer.parameter.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-helm.dataHelmTemplate.DataHelmTemplateTimeouts">DataHelmTemplateTimeouts</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#timeouts DataHelmTemplate#timeouts}. |
+| <code><a href="#@cdktn/provider-helm.dataHelmTemplate.DataHelmTemplate.Initializer.parameter.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-helm.dataHelmTemplate.DataHelmTemplateTimeouts">DataHelmTemplateTimeouts</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#timeouts \| DataHelmTemplate#timeouts}. |
 | <code><a href="#@cdktn/provider-helm.dataHelmTemplate.DataHelmTemplate.Initializer.parameter.validate">validate</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Validate your manifests against the Kubernetes cluster you are currently pointing at. |
 | <code><a href="#@cdktn/provider-helm.dataHelmTemplate.DataHelmTemplate.Initializer.parameter.values">values</a></code> | <code>java.util.List<java.lang.String></code> | List of values in raw yaml format to pass to helm. |
 | <code><a href="#@cdktn/provider-helm.dataHelmTemplate.DataHelmTemplate.Initializer.parameter.verify">verify</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Verify the package before installing it. |
@@ -192,7 +194,7 @@ Must be unique amongst siblings in the same scope
 
 Chart name to be installed. A path may be used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#chart DataHelmTemplate#chart}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#chart | DataHelmTemplate#chart}
 
 ---
 
@@ -202,7 +204,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Release name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#name DataHelmTemplate#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#name | DataHelmTemplate#name}
 
 ---
 
@@ -212,7 +214,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Kubernetes api versions used for Capabilities.APIVersions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#api_versions DataHelmTemplate#api_versions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#api_versions | DataHelmTemplate#api_versions}
 
 ---
 
@@ -224,7 +226,7 @@ If set, the installation process purges the chart on fail.
 
 The 'wait' flag will be set automatically if 'atomic' is used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#atomic DataHelmTemplate#atomic}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#atomic | DataHelmTemplate#atomic}
 
 ---
 
@@ -234,7 +236,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 List of rendered CRDs from the chart.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#crds DataHelmTemplate#crds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#crds | DataHelmTemplate#crds}
 
 ---
 
@@ -244,7 +246,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Create the namespace if it does not exist.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#create_namespace DataHelmTemplate#create_namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#create_namespace | DataHelmTemplate#create_namespace}
 
 ---
 
@@ -254,7 +256,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Run helm dependency update before installing the chart.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#dependency_update DataHelmTemplate#dependency_update}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#dependency_update | DataHelmTemplate#dependency_update}
 
 ---
 
@@ -264,7 +266,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Add a custom description.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#description DataHelmTemplate#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#description | DataHelmTemplate#description}
 
 ---
 
@@ -274,7 +276,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Use chart development versions, too. Equivalent to version '>0.0.0-0'. If `version` is set, this is ignored.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#devel DataHelmTemplate#devel}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#devel | DataHelmTemplate#devel}
 
 ---
 
@@ -284,7 +286,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 If set, the installation process will not validate rendered templates against the Kubernetes OpenAPI Schema.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#disable_openapi_validation DataHelmTemplate#disable_openapi_validation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#disable_openapi_validation | DataHelmTemplate#disable_openapi_validation}
 
 ---
 
@@ -294,7 +296,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Prevent hooks from running.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#disable_webhooks DataHelmTemplate#disable_webhooks}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#disable_webhooks | DataHelmTemplate#disable_webhooks}
 
 ---
 
@@ -304,7 +306,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Include CRDs in the templated output.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#include_crds DataHelmTemplate#include_crds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#include_crds | DataHelmTemplate#include_crds}
 
 ---
 
@@ -314,7 +316,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Set .Release.IsUpgrade instead of .Release.IsInstall.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#is_upgrade DataHelmTemplate#is_upgrade}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#is_upgrade | DataHelmTemplate#is_upgrade}
 
 ---
 
@@ -324,7 +326,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Location of public keys used for verification. Used only if `verify` is true.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#keyring DataHelmTemplate#keyring}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#keyring | DataHelmTemplate#keyring}
 
 ---
 
@@ -334,7 +336,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Kubernetes version used for Capabilities.KubeVersion.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#kube_version DataHelmTemplate#kube_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#kube_version | DataHelmTemplate#kube_version}
 
 ---
 
@@ -344,7 +346,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Concatenated rendered chart templates. This corresponds to the output of the `helm template` command.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#manifest DataHelmTemplate#manifest}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#manifest | DataHelmTemplate#manifest}
 
 ---
 
@@ -354,7 +356,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Map of rendered chart templates indexed by the template name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#manifests DataHelmTemplate#manifests}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#manifests | DataHelmTemplate#manifests}
 
 ---
 
@@ -364,7 +366,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Namespace to install the release into.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#namespace DataHelmTemplate#namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#namespace | DataHelmTemplate#namespace}
 
 ---
 
@@ -374,7 +376,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Rendered notes if the chart contains a `NOTES.txt`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#notes DataHelmTemplate#notes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#notes | DataHelmTemplate#notes}
 
 ---
 
@@ -384,7 +386,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Pass credentials to all domains.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#pass_credentials DataHelmTemplate#pass_credentials}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#pass_credentials | DataHelmTemplate#pass_credentials}
 
 ---
 
@@ -394,7 +396,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Postrender command config.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#postrender DataHelmTemplate#postrender}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#postrender | DataHelmTemplate#postrender}
 
 ---
 
@@ -404,7 +406,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 If set, render subchart notes along with the parent.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#render_subchart_notes DataHelmTemplate#render_subchart_notes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#render_subchart_notes | DataHelmTemplate#render_subchart_notes}
 
 ---
 
@@ -414,7 +416,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Re-use the given name, even if that name is already used. This is unsafe in production.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#replace DataHelmTemplate#replace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#replace | DataHelmTemplate#replace}
 
 ---
 
@@ -426,7 +428,7 @@ Repository where to locate the requested chart.
 
 If it is a URL the chart is installed without installing the repository.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#repository DataHelmTemplate#repository}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#repository | DataHelmTemplate#repository}
 
 ---
 
@@ -436,7 +438,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The repository's CA file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#repository_ca_file DataHelmTemplate#repository_ca_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#repository_ca_file | DataHelmTemplate#repository_ca_file}
 
 ---
 
@@ -446,7 +448,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The repository's cert file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#repository_cert_file DataHelmTemplate#repository_cert_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#repository_cert_file | DataHelmTemplate#repository_cert_file}
 
 ---
 
@@ -456,7 +458,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The repository's cert key file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#repository_key_file DataHelmTemplate#repository_key_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#repository_key_file | DataHelmTemplate#repository_key_file}
 
 ---
 
@@ -466,7 +468,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Password for HTTP basic authentication.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#repository_password DataHelmTemplate#repository_password}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#repository_password | DataHelmTemplate#repository_password}
 
 ---
 
@@ -476,7 +478,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Username for HTTP basic authentication.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#repository_username DataHelmTemplate#repository_username}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#repository_username | DataHelmTemplate#repository_username}
 
 ---
 
@@ -486,7 +488,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 When upgrading, reset the values to the ones built into the chart.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#reset_values DataHelmTemplate#reset_values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#reset_values | DataHelmTemplate#reset_values}
 
 ---
 
@@ -496,7 +498,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 When upgrading, reuse the last release's values and merge in any overrides. If 'reset_values' is specified, this is ignored.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#reuse_values DataHelmTemplate#reuse_values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#reuse_values | DataHelmTemplate#reuse_values}
 
 ---
 
@@ -506,7 +508,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Custom values to be merged with the values.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#set DataHelmTemplate#set}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#set | DataHelmTemplate#set}
 
 ---
 
@@ -516,7 +518,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Custom sensitive values to be merged with the values.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#set_list DataHelmTemplate#set_list}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#set_list | DataHelmTemplate#set_list}
 
 ---
 
@@ -526,7 +528,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Custom sensitive values to be merged with the values.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#set_sensitive DataHelmTemplate#set_sensitive}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#set_sensitive | DataHelmTemplate#set_sensitive}
 
 ---
 
@@ -536,7 +538,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Write-only custom values to be merged with the values.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#set_wo DataHelmTemplate#set_wo}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#set_wo | DataHelmTemplate#set_wo}
 
 ---
 
@@ -546,7 +548,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Only show manifests rendered from the given templates.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#show_only DataHelmTemplate#show_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#show_only | DataHelmTemplate#show_only}
 
 ---
 
@@ -556,7 +558,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 If set, no CRDs will be installed. By default, CRDs are installed if not already present.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#skip_crds DataHelmTemplate#skip_crds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#skip_crds | DataHelmTemplate#skip_crds}
 
 ---
 
@@ -566,7 +568,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 If set, tests will not be rendered. By default, tests are rendered.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#skip_tests DataHelmTemplate#skip_tests}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#skip_tests | DataHelmTemplate#skip_tests}
 
 ---
 
@@ -576,7 +578,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Time in seconds to wait for any individual Kubernetes operation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#timeout DataHelmTemplate#timeout}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#timeout | DataHelmTemplate#timeout}
 
 ---
 
@@ -584,7 +586,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* <a href="#@cdktn/provider-helm.dataHelmTemplate.DataHelmTemplateTimeouts">DataHelmTemplateTimeouts</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#timeouts DataHelmTemplate#timeouts}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#timeouts | DataHelmTemplate#timeouts}.
 
 ---
 
@@ -596,7 +598,7 @@ Validate your manifests against the Kubernetes cluster you are currently pointin
 
 This is the same validation performed on an install.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#validate DataHelmTemplate#validate}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#validate | DataHelmTemplate#validate}
 
 ---
 
@@ -606,7 +608,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 List of values in raw yaml format to pass to helm.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#values DataHelmTemplate#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#values | DataHelmTemplate#values}
 
 ---
 
@@ -616,7 +618,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Verify the package before installing it.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#verify DataHelmTemplate#verify}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#verify | DataHelmTemplate#verify}
 
 ---
 
@@ -626,7 +628,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Specify the exact chart version to install. If this is not specified, the latest version is installed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#version DataHelmTemplate#version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#version | DataHelmTemplate#version}
 
 ---
 
@@ -636,7 +638,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Will wait until all resources are in a ready state before marking the release as successful.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#wait DataHelmTemplate#wait}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#wait | DataHelmTemplate#wait}
 
 ---
 
@@ -1395,7 +1397,7 @@ The construct id used in the generated config for the DataHelmTemplate to import
 
 The id of the existing DataHelmTemplate that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -2682,7 +2684,7 @@ DataHelmTemplateConfig.builder()
 | <code><a href="#@cdktn/provider-helm.dataHelmTemplate.DataHelmTemplateConfig.property.skipCrds">skipCrds</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | If set, no CRDs will be installed. By default, CRDs are installed if not already present. |
 | <code><a href="#@cdktn/provider-helm.dataHelmTemplate.DataHelmTemplateConfig.property.skipTests">skipTests</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | If set, tests will not be rendered. By default, tests are rendered. |
 | <code><a href="#@cdktn/provider-helm.dataHelmTemplate.DataHelmTemplateConfig.property.timeout">timeout</a></code> | <code>java.lang.Number</code> | Time in seconds to wait for any individual Kubernetes operation. |
-| <code><a href="#@cdktn/provider-helm.dataHelmTemplate.DataHelmTemplateConfig.property.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-helm.dataHelmTemplate.DataHelmTemplateTimeouts">DataHelmTemplateTimeouts</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#timeouts DataHelmTemplate#timeouts}. |
+| <code><a href="#@cdktn/provider-helm.dataHelmTemplate.DataHelmTemplateConfig.property.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-helm.dataHelmTemplate.DataHelmTemplateTimeouts">DataHelmTemplateTimeouts</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#timeouts \| DataHelmTemplate#timeouts}. |
 | <code><a href="#@cdktn/provider-helm.dataHelmTemplate.DataHelmTemplateConfig.property.validate">validate</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Validate your manifests against the Kubernetes cluster you are currently pointing at. |
 | <code><a href="#@cdktn/provider-helm.dataHelmTemplate.DataHelmTemplateConfig.property.values">values</a></code> | <code>java.util.List<java.lang.String></code> | List of values in raw yaml format to pass to helm. |
 | <code><a href="#@cdktn/provider-helm.dataHelmTemplate.DataHelmTemplateConfig.property.verify">verify</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Verify the package before installing it. |
@@ -2771,7 +2773,7 @@ public java.lang.String getChart();
 
 Chart name to be installed. A path may be used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#chart DataHelmTemplate#chart}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#chart | DataHelmTemplate#chart}
 
 ---
 
@@ -2785,7 +2787,7 @@ public java.lang.String getName();
 
 Release name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#name DataHelmTemplate#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#name | DataHelmTemplate#name}
 
 ---
 
@@ -2799,7 +2801,7 @@ public java.util.List<java.lang.String> getApiVersions();
 
 Kubernetes api versions used for Capabilities.APIVersions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#api_versions DataHelmTemplate#api_versions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#api_versions | DataHelmTemplate#api_versions}
 
 ---
 
@@ -2815,7 +2817,7 @@ If set, the installation process purges the chart on fail.
 
 The 'wait' flag will be set automatically if 'atomic' is used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#atomic DataHelmTemplate#atomic}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#atomic | DataHelmTemplate#atomic}
 
 ---
 
@@ -2829,7 +2831,7 @@ public java.util.List<java.lang.String> getCrds();
 
 List of rendered CRDs from the chart.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#crds DataHelmTemplate#crds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#crds | DataHelmTemplate#crds}
 
 ---
 
@@ -2843,7 +2845,7 @@ public java.lang.Boolean|IResolvable getCreateNamespace();
 
 Create the namespace if it does not exist.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#create_namespace DataHelmTemplate#create_namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#create_namespace | DataHelmTemplate#create_namespace}
 
 ---
 
@@ -2857,7 +2859,7 @@ public java.lang.Boolean|IResolvable getDependencyUpdate();
 
 Run helm dependency update before installing the chart.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#dependency_update DataHelmTemplate#dependency_update}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#dependency_update | DataHelmTemplate#dependency_update}
 
 ---
 
@@ -2871,7 +2873,7 @@ public java.lang.String getDescription();
 
 Add a custom description.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#description DataHelmTemplate#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#description | DataHelmTemplate#description}
 
 ---
 
@@ -2885,7 +2887,7 @@ public java.lang.Boolean|IResolvable getDevel();
 
 Use chart development versions, too. Equivalent to version '>0.0.0-0'. If `version` is set, this is ignored.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#devel DataHelmTemplate#devel}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#devel | DataHelmTemplate#devel}
 
 ---
 
@@ -2899,7 +2901,7 @@ public java.lang.Boolean|IResolvable getDisableOpenapiValidation();
 
 If set, the installation process will not validate rendered templates against the Kubernetes OpenAPI Schema.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#disable_openapi_validation DataHelmTemplate#disable_openapi_validation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#disable_openapi_validation | DataHelmTemplate#disable_openapi_validation}
 
 ---
 
@@ -2913,7 +2915,7 @@ public java.lang.Boolean|IResolvable getDisableWebhooks();
 
 Prevent hooks from running.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#disable_webhooks DataHelmTemplate#disable_webhooks}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#disable_webhooks | DataHelmTemplate#disable_webhooks}
 
 ---
 
@@ -2927,7 +2929,7 @@ public java.lang.Boolean|IResolvable getIncludeCrds();
 
 Include CRDs in the templated output.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#include_crds DataHelmTemplate#include_crds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#include_crds | DataHelmTemplate#include_crds}
 
 ---
 
@@ -2941,7 +2943,7 @@ public java.lang.Boolean|IResolvable getIsUpgrade();
 
 Set .Release.IsUpgrade instead of .Release.IsInstall.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#is_upgrade DataHelmTemplate#is_upgrade}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#is_upgrade | DataHelmTemplate#is_upgrade}
 
 ---
 
@@ -2955,7 +2957,7 @@ public java.lang.String getKeyring();
 
 Location of public keys used for verification. Used only if `verify` is true.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#keyring DataHelmTemplate#keyring}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#keyring | DataHelmTemplate#keyring}
 
 ---
 
@@ -2969,7 +2971,7 @@ public java.lang.String getKubeVersion();
 
 Kubernetes version used for Capabilities.KubeVersion.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#kube_version DataHelmTemplate#kube_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#kube_version | DataHelmTemplate#kube_version}
 
 ---
 
@@ -2983,7 +2985,7 @@ public java.lang.String getManifest();
 
 Concatenated rendered chart templates. This corresponds to the output of the `helm template` command.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#manifest DataHelmTemplate#manifest}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#manifest | DataHelmTemplate#manifest}
 
 ---
 
@@ -2997,7 +2999,7 @@ public java.util.Map<java.lang.String, java.lang.String> getManifests();
 
 Map of rendered chart templates indexed by the template name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#manifests DataHelmTemplate#manifests}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#manifests | DataHelmTemplate#manifests}
 
 ---
 
@@ -3011,7 +3013,7 @@ public java.lang.String getNamespace();
 
 Namespace to install the release into.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#namespace DataHelmTemplate#namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#namespace | DataHelmTemplate#namespace}
 
 ---
 
@@ -3025,7 +3027,7 @@ public java.lang.String getNotes();
 
 Rendered notes if the chart contains a `NOTES.txt`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#notes DataHelmTemplate#notes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#notes | DataHelmTemplate#notes}
 
 ---
 
@@ -3039,7 +3041,7 @@ public java.lang.Boolean|IResolvable getPassCredentials();
 
 Pass credentials to all domains.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#pass_credentials DataHelmTemplate#pass_credentials}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#pass_credentials | DataHelmTemplate#pass_credentials}
 
 ---
 
@@ -3053,7 +3055,7 @@ public DataHelmTemplatePostrender getPostrender();
 
 Postrender command config.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#postrender DataHelmTemplate#postrender}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#postrender | DataHelmTemplate#postrender}
 
 ---
 
@@ -3067,7 +3069,7 @@ public java.lang.Boolean|IResolvable getRenderSubchartNotes();
 
 If set, render subchart notes along with the parent.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#render_subchart_notes DataHelmTemplate#render_subchart_notes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#render_subchart_notes | DataHelmTemplate#render_subchart_notes}
 
 ---
 
@@ -3081,7 +3083,7 @@ public java.lang.Boolean|IResolvable getReplace();
 
 Re-use the given name, even if that name is already used. This is unsafe in production.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#replace DataHelmTemplate#replace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#replace | DataHelmTemplate#replace}
 
 ---
 
@@ -3097,7 +3099,7 @@ Repository where to locate the requested chart.
 
 If it is a URL the chart is installed without installing the repository.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#repository DataHelmTemplate#repository}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#repository | DataHelmTemplate#repository}
 
 ---
 
@@ -3111,7 +3113,7 @@ public java.lang.String getRepositoryCaFile();
 
 The repository's CA file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#repository_ca_file DataHelmTemplate#repository_ca_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#repository_ca_file | DataHelmTemplate#repository_ca_file}
 
 ---
 
@@ -3125,7 +3127,7 @@ public java.lang.String getRepositoryCertFile();
 
 The repository's cert file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#repository_cert_file DataHelmTemplate#repository_cert_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#repository_cert_file | DataHelmTemplate#repository_cert_file}
 
 ---
 
@@ -3139,7 +3141,7 @@ public java.lang.String getRepositoryKeyFile();
 
 The repository's cert key file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#repository_key_file DataHelmTemplate#repository_key_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#repository_key_file | DataHelmTemplate#repository_key_file}
 
 ---
 
@@ -3153,7 +3155,7 @@ public java.lang.String getRepositoryPassword();
 
 Password for HTTP basic authentication.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#repository_password DataHelmTemplate#repository_password}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#repository_password | DataHelmTemplate#repository_password}
 
 ---
 
@@ -3167,7 +3169,7 @@ public java.lang.String getRepositoryUsername();
 
 Username for HTTP basic authentication.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#repository_username DataHelmTemplate#repository_username}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#repository_username | DataHelmTemplate#repository_username}
 
 ---
 
@@ -3181,7 +3183,7 @@ public java.lang.Boolean|IResolvable getResetValues();
 
 When upgrading, reset the values to the ones built into the chart.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#reset_values DataHelmTemplate#reset_values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#reset_values | DataHelmTemplate#reset_values}
 
 ---
 
@@ -3195,7 +3197,7 @@ public java.lang.Boolean|IResolvable getReuseValues();
 
 When upgrading, reuse the last release's values and merge in any overrides. If 'reset_values' is specified, this is ignored.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#reuse_values DataHelmTemplate#reuse_values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#reuse_values | DataHelmTemplate#reuse_values}
 
 ---
 
@@ -3209,7 +3211,7 @@ public IResolvable|java.util.List<DataHelmTemplateSet> getSet();
 
 Custom values to be merged with the values.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#set DataHelmTemplate#set}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#set | DataHelmTemplate#set}
 
 ---
 
@@ -3223,7 +3225,7 @@ public IResolvable|java.util.List<DataHelmTemplateSetListStruct> getSetList();
 
 Custom sensitive values to be merged with the values.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#set_list DataHelmTemplate#set_list}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#set_list | DataHelmTemplate#set_list}
 
 ---
 
@@ -3237,7 +3239,7 @@ public IResolvable|java.util.List<DataHelmTemplateSetSensitive> getSetSensitive(
 
 Custom sensitive values to be merged with the values.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#set_sensitive DataHelmTemplate#set_sensitive}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#set_sensitive | DataHelmTemplate#set_sensitive}
 
 ---
 
@@ -3251,7 +3253,7 @@ public IResolvable|java.util.List<DataHelmTemplateSetWo> getSetWo();
 
 Write-only custom values to be merged with the values.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#set_wo DataHelmTemplate#set_wo}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#set_wo | DataHelmTemplate#set_wo}
 
 ---
 
@@ -3265,7 +3267,7 @@ public java.util.List<java.lang.String> getShowOnly();
 
 Only show manifests rendered from the given templates.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#show_only DataHelmTemplate#show_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#show_only | DataHelmTemplate#show_only}
 
 ---
 
@@ -3279,7 +3281,7 @@ public java.lang.Boolean|IResolvable getSkipCrds();
 
 If set, no CRDs will be installed. By default, CRDs are installed if not already present.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#skip_crds DataHelmTemplate#skip_crds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#skip_crds | DataHelmTemplate#skip_crds}
 
 ---
 
@@ -3293,7 +3295,7 @@ public java.lang.Boolean|IResolvable getSkipTests();
 
 If set, tests will not be rendered. By default, tests are rendered.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#skip_tests DataHelmTemplate#skip_tests}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#skip_tests | DataHelmTemplate#skip_tests}
 
 ---
 
@@ -3307,7 +3309,7 @@ public java.lang.Number getTimeout();
 
 Time in seconds to wait for any individual Kubernetes operation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#timeout DataHelmTemplate#timeout}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#timeout | DataHelmTemplate#timeout}
 
 ---
 
@@ -3319,7 +3321,7 @@ public DataHelmTemplateTimeouts getTimeouts();
 
 - *Type:* <a href="#@cdktn/provider-helm.dataHelmTemplate.DataHelmTemplateTimeouts">DataHelmTemplateTimeouts</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#timeouts DataHelmTemplate#timeouts}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#timeouts | DataHelmTemplate#timeouts}.
 
 ---
 
@@ -3335,7 +3337,7 @@ Validate your manifests against the Kubernetes cluster you are currently pointin
 
 This is the same validation performed on an install.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#validate DataHelmTemplate#validate}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#validate | DataHelmTemplate#validate}
 
 ---
 
@@ -3349,7 +3351,7 @@ public java.util.List<java.lang.String> getValues();
 
 List of values in raw yaml format to pass to helm.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#values DataHelmTemplate#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#values | DataHelmTemplate#values}
 
 ---
 
@@ -3363,7 +3365,7 @@ public java.lang.Boolean|IResolvable getVerify();
 
 Verify the package before installing it.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#verify DataHelmTemplate#verify}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#verify | DataHelmTemplate#verify}
 
 ---
 
@@ -3377,7 +3379,7 @@ public java.lang.String getVersion();
 
 Specify the exact chart version to install. If this is not specified, the latest version is installed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#version DataHelmTemplate#version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#version | DataHelmTemplate#version}
 
 ---
 
@@ -3391,7 +3393,7 @@ public java.lang.Boolean|IResolvable getWait();
 
 Will wait until all resources are in a ready state before marking the release as successful.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#wait DataHelmTemplate#wait}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#wait | DataHelmTemplate#wait}
 
 ---
 
@@ -3427,7 +3429,7 @@ public java.lang.String getBinaryPath();
 
 The common binary path.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#binary_path DataHelmTemplate#binary_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#binary_path | DataHelmTemplate#binary_path}
 
 ---
 
@@ -3441,7 +3443,7 @@ public java.util.List<java.lang.String> getArgs();
 
 An argument to the post-renderer (can specify multiple).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#args DataHelmTemplate#args}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#args | DataHelmTemplate#args}
 
 ---
 
@@ -3463,9 +3465,9 @@ DataHelmTemplateSet.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-helm.dataHelmTemplate.DataHelmTemplateSet.property.name">name</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#name DataHelmTemplate#name}. |
-| <code><a href="#@cdktn/provider-helm.dataHelmTemplate.DataHelmTemplateSet.property.type">type</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#type DataHelmTemplate#type}. |
-| <code><a href="#@cdktn/provider-helm.dataHelmTemplate.DataHelmTemplateSet.property.value">value</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#value DataHelmTemplate#value}. |
+| <code><a href="#@cdktn/provider-helm.dataHelmTemplate.DataHelmTemplateSet.property.name">name</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#name \| DataHelmTemplate#name}. |
+| <code><a href="#@cdktn/provider-helm.dataHelmTemplate.DataHelmTemplateSet.property.type">type</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#type \| DataHelmTemplate#type}. |
+| <code><a href="#@cdktn/provider-helm.dataHelmTemplate.DataHelmTemplateSet.property.value">value</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#value \| DataHelmTemplate#value}. |
 
 ---
 
@@ -3477,7 +3479,7 @@ public java.lang.String getName();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#name DataHelmTemplate#name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#name | DataHelmTemplate#name}.
 
 ---
 
@@ -3489,7 +3491,7 @@ public java.lang.String getType();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#type DataHelmTemplate#type}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#type | DataHelmTemplate#type}.
 
 ---
 
@@ -3501,7 +3503,7 @@ public java.lang.String getValue();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#value DataHelmTemplate#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#value | DataHelmTemplate#value}.
 
 ---
 
@@ -3522,8 +3524,8 @@ DataHelmTemplateSetListStruct.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-helm.dataHelmTemplate.DataHelmTemplateSetListStruct.property.value">value</a></code> | <code>java.util.List<java.lang.String></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#value DataHelmTemplate#value}. |
-| <code><a href="#@cdktn/provider-helm.dataHelmTemplate.DataHelmTemplateSetListStruct.property.name">name</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#name DataHelmTemplate#name}. |
+| <code><a href="#@cdktn/provider-helm.dataHelmTemplate.DataHelmTemplateSetListStruct.property.value">value</a></code> | <code>java.util.List<java.lang.String></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#value \| DataHelmTemplate#value}. |
+| <code><a href="#@cdktn/provider-helm.dataHelmTemplate.DataHelmTemplateSetListStruct.property.name">name</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#name \| DataHelmTemplate#name}. |
 
 ---
 
@@ -3535,7 +3537,7 @@ public java.util.List<java.lang.String> getValue();
 
 - *Type:* java.util.List<java.lang.String>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#value DataHelmTemplate#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#value | DataHelmTemplate#value}.
 
 ---
 
@@ -3547,7 +3549,7 @@ public java.lang.String getName();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#name DataHelmTemplate#name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#name | DataHelmTemplate#name}.
 
 ---
 
@@ -3569,9 +3571,9 @@ DataHelmTemplateSetSensitive.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-helm.dataHelmTemplate.DataHelmTemplateSetSensitive.property.name">name</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#name DataHelmTemplate#name}. |
-| <code><a href="#@cdktn/provider-helm.dataHelmTemplate.DataHelmTemplateSetSensitive.property.value">value</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#value DataHelmTemplate#value}. |
-| <code><a href="#@cdktn/provider-helm.dataHelmTemplate.DataHelmTemplateSetSensitive.property.type">type</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#type DataHelmTemplate#type}. |
+| <code><a href="#@cdktn/provider-helm.dataHelmTemplate.DataHelmTemplateSetSensitive.property.name">name</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#name \| DataHelmTemplate#name}. |
+| <code><a href="#@cdktn/provider-helm.dataHelmTemplate.DataHelmTemplateSetSensitive.property.value">value</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#value \| DataHelmTemplate#value}. |
+| <code><a href="#@cdktn/provider-helm.dataHelmTemplate.DataHelmTemplateSetSensitive.property.type">type</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#type \| DataHelmTemplate#type}. |
 
 ---
 
@@ -3583,7 +3585,7 @@ public java.lang.String getName();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#name DataHelmTemplate#name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#name | DataHelmTemplate#name}.
 
 ---
 
@@ -3595,7 +3597,7 @@ public java.lang.String getValue();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#value DataHelmTemplate#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#value | DataHelmTemplate#value}.
 
 ---
 
@@ -3607,7 +3609,7 @@ public java.lang.String getType();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#type DataHelmTemplate#type}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#type | DataHelmTemplate#type}.
 
 ---
 
@@ -3629,9 +3631,9 @@ DataHelmTemplateSetWo.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-helm.dataHelmTemplate.DataHelmTemplateSetWo.property.name">name</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#name DataHelmTemplate#name}. |
-| <code><a href="#@cdktn/provider-helm.dataHelmTemplate.DataHelmTemplateSetWo.property.value">value</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#value DataHelmTemplate#value}. |
-| <code><a href="#@cdktn/provider-helm.dataHelmTemplate.DataHelmTemplateSetWo.property.type">type</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#type DataHelmTemplate#type}. |
+| <code><a href="#@cdktn/provider-helm.dataHelmTemplate.DataHelmTemplateSetWo.property.name">name</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#name \| DataHelmTemplate#name}. |
+| <code><a href="#@cdktn/provider-helm.dataHelmTemplate.DataHelmTemplateSetWo.property.value">value</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#value \| DataHelmTemplate#value}. |
+| <code><a href="#@cdktn/provider-helm.dataHelmTemplate.DataHelmTemplateSetWo.property.type">type</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#type \| DataHelmTemplate#type}. |
 
 ---
 
@@ -3643,7 +3645,7 @@ public java.lang.String getName();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#name DataHelmTemplate#name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#name | DataHelmTemplate#name}.
 
 ---
 
@@ -3655,7 +3657,7 @@ public java.lang.String getValue();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#value DataHelmTemplate#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#value | DataHelmTemplate#value}.
 
 ---
 
@@ -3667,7 +3669,7 @@ public java.lang.String getType();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#type DataHelmTemplate#type}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#type | DataHelmTemplate#type}.
 
 ---
 
@@ -3701,13 +3703,15 @@ public java.lang.String getRead();
 
 A string that can be [parsed as a duration](https://pkg.go.dev/time#ParseDuration) consisting of numbers and unit suffixes, such as "30s" or "2h45m". Valid time units are "s" (seconds), "m" (minutes), "h" (hours).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#read DataHelmTemplate#read}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/helm/3.3.0/docs/data-sources/template#read | DataHelmTemplate#read}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataHelmTemplatePostrenderOutputReference <a name="DataHelmTemplatePostrenderOutputReference" id="@cdktn/provider-helm.dataHelmTemplate.DataHelmTemplatePostrenderOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-helm.dataHelmTemplate.DataHelmTemplatePostrenderOutputReference.Initializer"></a>
 
@@ -4009,6 +4013,8 @@ public IResolvable|DataHelmTemplatePostrender getInternalValue();
 
 ### DataHelmTemplateSetList <a name="DataHelmTemplateSetList" id="@cdktn/provider-helm.dataHelmTemplate.DataHelmTemplateSetList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-helm.dataHelmTemplate.DataHelmTemplateSetList.Initializer"></a>
 
 ```java
@@ -4169,6 +4175,8 @@ public IResolvable|java.util.List<DataHelmTemplateSet> getInternalValue();
 
 ### DataHelmTemplateSetListStructList <a name="DataHelmTemplateSetListStructList" id="@cdktn/provider-helm.dataHelmTemplate.DataHelmTemplateSetListStructList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-helm.dataHelmTemplate.DataHelmTemplateSetListStructList.Initializer"></a>
 
 ```java
@@ -4328,6 +4336,8 @@ public IResolvable|java.util.List<DataHelmTemplateSetListStruct> getInternalValu
 
 
 ### DataHelmTemplateSetListStructOutputReference <a name="DataHelmTemplateSetListStructOutputReference" id="@cdktn/provider-helm.dataHelmTemplate.DataHelmTemplateSetListStructOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-helm.dataHelmTemplate.DataHelmTemplateSetListStructOutputReference.Initializer"></a>
 
@@ -4646,6 +4656,8 @@ public IResolvable|DataHelmTemplateSetListStruct getInternalValue();
 
 
 ### DataHelmTemplateSetOutputReference <a name="DataHelmTemplateSetOutputReference" id="@cdktn/provider-helm.dataHelmTemplate.DataHelmTemplateSetOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-helm.dataHelmTemplate.DataHelmTemplateSetOutputReference.Initializer"></a>
 
@@ -4994,6 +5006,8 @@ public IResolvable|DataHelmTemplateSet getInternalValue();
 
 ### DataHelmTemplateSetSensitiveList <a name="DataHelmTemplateSetSensitiveList" id="@cdktn/provider-helm.dataHelmTemplate.DataHelmTemplateSetSensitiveList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-helm.dataHelmTemplate.DataHelmTemplateSetSensitiveList.Initializer"></a>
 
 ```java
@@ -5153,6 +5167,8 @@ public IResolvable|java.util.List<DataHelmTemplateSetSensitive> getInternalValue
 
 
 ### DataHelmTemplateSetSensitiveOutputReference <a name="DataHelmTemplateSetSensitiveOutputReference" id="@cdktn/provider-helm.dataHelmTemplate.DataHelmTemplateSetSensitiveOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-helm.dataHelmTemplate.DataHelmTemplateSetSensitiveOutputReference.Initializer"></a>
 
@@ -5494,6 +5510,8 @@ public IResolvable|DataHelmTemplateSetSensitive getInternalValue();
 
 ### DataHelmTemplateSetWoList <a name="DataHelmTemplateSetWoList" id="@cdktn/provider-helm.dataHelmTemplate.DataHelmTemplateSetWoList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-helm.dataHelmTemplate.DataHelmTemplateSetWoList.Initializer"></a>
 
 ```java
@@ -5653,6 +5671,8 @@ public IResolvable|java.util.List<DataHelmTemplateSetWo> getInternalValue();
 
 
 ### DataHelmTemplateSetWoOutputReference <a name="DataHelmTemplateSetWoOutputReference" id="@cdktn/provider-helm.dataHelmTemplate.DataHelmTemplateSetWoOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-helm.dataHelmTemplate.DataHelmTemplateSetWoOutputReference.Initializer"></a>
 
@@ -5993,6 +6013,8 @@ public IResolvable|DataHelmTemplateSetWo getInternalValue();
 
 
 ### DataHelmTemplateTimeoutsOutputReference <a name="DataHelmTemplateTimeoutsOutputReference" id="@cdktn/provider-helm.dataHelmTemplate.DataHelmTemplateTimeoutsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-helm.dataHelmTemplate.DataHelmTemplateTimeoutsOutputReference.Initializer"></a>
 
